@@ -1,0 +1,2 @@
+# Publica también la carpeta .well-known (enlaces de Tkabi App en Android)
+include: [".well-known"]
