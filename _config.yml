@@ -4,8 +4,7 @@ include: [".well-known"]
 # Notas: cada archivo de _posts/ es una nota. Se publica en /notas/nombre/
 timezone: America/Costa_Rica
 future: true
-permalink: /notas/:title/
 exclude: [Readme.txt, LICENSE]
 defaults:
   - scope: {path: "_posts"}
-    values: {layout: nota}
+    values: {layout: nota, permalink: "/notas/:title/"}
