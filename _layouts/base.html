@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% assign desc = page.resumen | default: page.descripcion %}{% assign foto = page.foto | default: "/assets/img/jean-vancouver.webp" -%}
+<title>{% if page.url == "/" %}{{ page.title }}{% else %}{{ page.title }} | Jean Barrantes{% endif %}</title>
+<meta name="description" content="{{ desc | escape }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:image" content="https://jeancabr.github.io{{ foto }}">
+<meta name="theme-color" content="#1f4d3a">
+<link rel="icon" href="/assets/img/cvicon.png">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/sitio.css?v=1">
+</head>
+<body>
+<header class="barra"><nav class="w menu" aria-label="Principal"><a href="/">Jean Barrantes</a>{% for m in site.data.menu %}<a href="{{ m.url }}"{% if page.url == m.url or page.seccion == m.url %} aria-current="page"{% endif %}>{{ m.nombre }}</a>{% endfor %}</nav></header>
+<main>
+{{ content }}
+</main>
+<footer class="w pie"><div><h2>Contacto</h2><p><a href="mailto:jeancarlobr95@gmail.com">jeancarlobr95@gmail.com</a></p></div>
+<ul><li><a href="https://open.spotify.com/artist/2GwX6C0YKFHgNMPemD0vEU">Spotify</a></li><li><a href="https://www.youtube.com/channel/UCKIaeAZlab8vx5_OtSNTiXw">YouTube</a></li><li><a href="https://www.facebook.com/jeancarlo.barrantes/">Facebook</a></li><li><a href="https://www.linkedin.com/in/jean-carlo-barrantes-rodr%C3%ADguez-49480a196/">LinkedIn</a></li></ul></footer>
+</body></html>

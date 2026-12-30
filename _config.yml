@@ -1,2 +1,11 @@
 # Publica también la carpeta .well-known (enlaces de Tkabi App en Android)
 include: [".well-known"]
+
+# Notas: cada archivo de _posts/ es una nota. Se publica en /notas/nombre/
+timezone: America/Costa_Rica
+future: true
+permalink: /notas/:title/
+exclude: [Readme.txt, LICENSE]
+defaults:
+  - scope: {path: "_posts"}
+    values: {layout: nota}
