@@ -1,19 +1,21 @@
 ---
 title: "Artesanías JB: trabajos en madera y grabado láser"
-resumen: Rótulos, tablas y regalos personalizados, hechos en Jicaral de Lepanto.
-foto: /assets/img/notas/jb-apretados-lista.webp
-alt: Rótulo de madera con letras y dibujos de helados grabados con láser
+resumen: Rótulos, muebles, tablas y regalos personalizados, hechos en Jicaral de Lepanto.
+foto: /assets/img/notas/jb-tabla.webp
+alt: Tabla de picar con un oso, un venado, montañas y herramientas cruzadas, grabados con láser
+foco: 55% 68%
 color: madera
 ---
-Artesanías JB es mi emprendimiento. Hago rótulos, artesanías y otros productos personalizados, casi siempre en madera y con grabado láser.
+Artesanías JB es mi emprendimiento. Hago rótulos, muebles, artesanías y otros productos personalizados, casi siempre en madera y con grabado láser. La tabla de la portada, por ejemplo, recuerda el viaje a Columbia Británica de 2026.
 
 ## Algunos trabajos
 
 <div class="fotos peq">
+<figure><img src="/assets/img/notas/jb-manigordo.webp" alt="Pilón de madera con un manigordo entre plantas y el nombre Leopardus pardalis grabados" loading="lazy"><figcaption>Pilón con un manigordo grabado, para los guacamoles.</figcaption></figure>
+<figure><img src="/assets/img/notas/jb-lavamanos.webp" alt="Mueble de madera barnizada con una rama de flores grabada en la puerta" loading="lazy" style="object-position:50% 60%"><figcaption>Mueble para lavamanos, con flores grabadas en la puerta.</figcaption></figure>
+<figure class="todo"><img src="/assets/img/notas/jb-rotulo.webp" alt="Rótulo de madera de la Oficina Subregional Paquera-Lepanto, colocado en la entrada" loading="lazy"><figcaption>Rótulo de la Oficina Subregional Paquera-Lepanto del SINAC.</figcaption></figure>
 <figure><img src="/assets/img/notas/jb-victoria.webp" alt="Rótulo de madera con el texto Finca Victoria" loading="lazy"><figcaption>Rótulo para Finca Victoria, de 120 × 48 cm.</figcaption></figure>
-<figure><img src="/assets/img/notas/jb-tabla.webp" alt="Tabla de cocina con un bosque, montañas y herramientas grabadas" loading="lazy"><figcaption>Tabla grabada en recuerdo del viaje a Columbia Británica, 2026.</figcaption></figure>
-<figure><img src="/assets/img/notas/jb-sinac.webp" alt="Rótulo de madera de la Oficina Subregional Paquera-Lepanto, en el taller" loading="lazy"><figcaption>Rótulo de la Oficina Subregional Paquera-Lepanto, en el taller.</figcaption></figure>
-<figure><img src="/assets/img/notas/jb-rotulo.webp" alt="El mismo rótulo ya colocado en la oficina" loading="lazy"><figcaption>El mismo rótulo, ya instalado.</figcaption></figure>
+<figure><img src="/assets/img/notas/jb-apretados-lista.webp" alt="Rótulo de madera con dibujos de helados y el texto Tenemos apretados" loading="lazy"><figcaption>Rótulo para una venta de apretados.</figcaption></figure>
 </div>
 
 ## Qué se puede grabar
