@@ -14,7 +14,7 @@ Artesanías JB es mi emprendimiento. Hago rótulos, muebles, artesanías y otros
 <figure><img src="/assets/img/notas/jb-manigordo.webp" alt="Pilón de madera con un manigordo entre plantas y el nombre Leopardus pardalis grabados" loading="lazy"><figcaption>Pilón con un manigordo grabado, para los guacamoles.</figcaption></figure>
 <figure><img src="/assets/img/notas/jb-lavamanos.webp" alt="Mueble de madera barnizada con una rama de flores grabada en la puerta" loading="lazy" style="object-position:50% 60%"><figcaption>Mueble para lavamanos, hecho completo en el taller, con flores grabadas en la puerta.</figcaption></figure>
 <figure class="todo"><img src="/assets/img/notas/jb-rotulo.webp" alt="Rótulo de madera de la Oficina Subregional Paquera-Lepanto, colocado en la entrada" loading="lazy"><figcaption>Rótulo de la Oficina Subregional Paquera-Lepanto del SINAC.</figcaption></figure>
-<figure class="todo"><img src="/assets/img/notas/jb-finca-victoria.webp" alt="Rótulo de madera con el texto Finca Victoria y dos cabezas de ganado grabadas" loading="lazy"><figcaption>Rótulo para Finca Victoria, de 120 × 48 cm.</figcaption></figure>
+<figure class="todo"><img src="/assets/img/notas/jb-rotulo-victoria.webp" alt="Rótulo de madera con el texto Finca Victoria y dos cabezas de ganado grabadas" loading="lazy"><figcaption>Detalle del rótulo para Finca Victoria, de 120 × 48 cm.</figcaption></figure>
 <figure class="todo"><img src="/assets/img/notas/jb-apretados.webp" alt="Rótulo de madera con dibujos de helados y frutas y el texto Tenemos apretados a 600" loading="lazy"><figcaption>Rótulo para una venta de apretados.</figcaption></figure>
 </div>
 
