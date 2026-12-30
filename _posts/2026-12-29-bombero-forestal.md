@@ -8,6 +8,12 @@ color: casco
 ---
 Soy bombero forestal desde el 2018, cuando llevé el primer curso, y desde entonces esta profesión me ha interesado muchísimo. Por eso me enorgullece que hoy sea parte de mi trabajo: soy profesional forestal del SINAC en la subregión Paquera-Lepanto y, además de mis labores ordinarias, me corresponde atender los incendios forestales.
 
+## De la cuadrilla al mando
+
+He participado en distintos roles: empecé como bombero forestal, pasé por líder de cuadrilla y he llegado a ser comandante del incidente (CI) en algunos incendios forestales de nivel 1.
+
+En los últimos años participo cada vez más en actividades de prevención y control de incendios forestales. En ese camino he aprendido de compañeros con vasta experiencia y con disposición para enseñar y transmitir lo que han vivido.
+
 ## Dos veces en Canadá
 
 En agosto de 2025 y en agosto de 2026 participé en los despliegues que Costa Rica envió a Canadá. Estuve un mes en la provincia de Manitoba y otro en Columbia Británica, y fueron dos experiencias muy distintas.
