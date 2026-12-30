@@ -31,7 +31,7 @@ Así han aparecido coyotes, tolomucos, saínos y pizotes. Las fotos que siguen e
 
 También inicié un proyecto de parcelas permanentes. La idea es medir los mismos árboles con el paso del tiempo para estudiar cómo se comporta el bosque.
 
-<div class="fotos una ancha"><figure><img src="/assets/img/notas/finca-parcela.webp" alt="Tubo blanco con la punta pintada de anaranjado, clavado entre la vegetación del bosque" loading="lazy"><figcaption>Tubo pintado que sirve de marca dentro del bosque.</figcaption></figure>
+<div class="fotos una ancha"><figure><img src="/assets/img/notas/finca-parcela.webp" alt="Tubo blanco con la punta pintada de anaranjado, clavado entre la vegetación del bosque" loading="lazy"><figcaption>Tubo pintado que sirve para delimitar las parcelas de medición permanentes.</figcaption></figure>
 </div>
 
 ## Las observaciones están abiertas
