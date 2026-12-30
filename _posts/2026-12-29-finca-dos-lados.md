@@ -1,6 +1,6 @@
 ---
 title: Lo que vive en Finca Dos Lados
-resumen: Cámaras trampa, parcelas permanentes y casi 200 especies registradas en un bosque nuboso de Sarchí.
+resumen: Cámaras trampa, parcelas permanentes y más de 190 especies registradas en un bosque nuboso de Sarchí.
 foto: /assets/img/notas/finca-vibora.webp
 alt: Víbora verde y negra enrollada sobre la hojarasca, con la cabeza levantada
 foco: 66% 50%
@@ -36,7 +36,7 @@ También inicié un proyecto de parcelas permanentes. La idea es medir los mismo
 
 ## Las observaciones están abiertas
 
-Lo que se encuentra se registra en iNaturalist. Al 29 de diciembre de 2026 el proyecto tiene 288 observaciones de 191 especies, hechas por seis personas. De esas, 178 son mías.
+Lo que se encuentra se registra en iNaturalist, y cualquiera puede consultarlo. Ya son más de 190 especies registradas.
 
 <div class="fotos">
 <figure><img src="/assets/img/notas/finca-utricularia.webp" alt="Flor blanca con bordes lila que sale de un tronco con musgo" loading="lazy"><figcaption><i>Utricularia jamesoniana</i>, septiembre de 2023. Registro de leo_alvalc.</figcaption></figure>
