@@ -102,3 +102,4 @@ h3{font-size:1.9rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.disco.gira>svg{animation:none}}
 
 @media(min-width:821px){.fotos.tres{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.menu,body.musica .menu{gap:.1rem 3.5vw;font-size:clamp(.86rem,4vw,1rem)}}
