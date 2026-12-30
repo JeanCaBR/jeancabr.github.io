@@ -10,7 +10,19 @@ Soy bombero forestal desde el 2018, cuando llevé el primer curso, y desde enton
 
 ## Dos veces en Canadá
 
-En agosto de 2025 y en agosto de 2026 participé en los despliegues que Costa Rica envió a Canadá. Estuve un mes en la provincia de Manitoba y otro en Columbia Británica.
+En agosto de 2025 y en agosto de 2026 participé en los despliegues que Costa Rica envió a Canadá. Estuve un mes en la provincia de Manitoba y otro en Columbia Británica, y fueron dos experiencias muy distintas.
+
+### Manitoba, 2025
+
+Fue muy exigente físicamente. Entrábamos y salíamos en helicóptero, acampábamos y nos preparábamos la comida de campo todos los días. Lo que no esperaba era lo difícil que sería soportar, día tras día, el frío junto con la humedad.
+
+Ahí se volvió muy valioso el apoyo emocional y psicológico de los compañeros, y creo que fue un factor clave. Compartir el campamento fortaleció el trabajo en equipo. Con comodidades muy limitadas, todo el contingente cumplió con éxito la misión que nos asignaron.
+
+### Columbia Británica, 2026
+
+Esta vez las comodidades fueron excelentes. Lo agotador fueron los viajes en carro, de largas distancias todos los días, y respirar polvo y humo en todo lugar y momento.
+
+Gracias a Dios, trabajé con excelentes profesionales y excelentes personas, y así logramos con total éxito los objetivos que nos asignaron.
 
 <div class="fotos una"><figure><img src="/assets/img/jean-bombero.webp" alt="Jean Carlo con el equipo de bombero forestal y una herramienta de corte, en un bosque quemado" loading="lazy"><figcaption>Con el equipo de trabajo, en un bosque quemado.</figcaption></figure></div>
 

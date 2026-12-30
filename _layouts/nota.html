@@ -2,7 +2,7 @@
 layout: base
 ---
 <article>
-<header class="cabn {{ page.color }}"><div class="w"><img src="{{ page.foto }}" alt="{{ page.alt | escape }}"{% if page.foco %} style="object-position:{{ page.foco }}"{% endif %}><div><h1>{{ page.title }}</h1><p>{{ page.resumen }}</p><p>{% include fecha.html f=page.date %}</p></div></div></header>
+<header class="cabn {{ page.color }}"><div class="w"><img src="{{ page.foto }}" alt="{{ page.alt | escape }}"{% if page.foco %} style="object-position:{{ page.foco }}"{% endif %}><div><h1>{{ page.title }}</h1><p>{{ page.resumen }}</p><p>{% include fecha.html f=page.date %}</p>{% if page.credito %}<p>{{ page.credito }}</p>{% endif %}</div></div></header>
 <div class="w texto">
 {{ content }}
 </div>

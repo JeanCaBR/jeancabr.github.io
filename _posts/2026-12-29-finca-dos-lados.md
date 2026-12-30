@@ -4,6 +4,7 @@ resumen: Cámaras trampa, parcelas permanentes y más de 190 especies registrada
 foto: /assets/img/notas/finca-vibora.webp
 alt: Víbora verde y negra enrollada sobre la hojarasca, con la cabeza levantada
 foco: 66% 50%
+credito: "Foto de portada: Leonardo Álvarez Alcázar"
 color: bosque
 ---
 Finca Dos Lados está en Sarchí, Alajuela. Desde abril de 2021 investigo ahí la composición y la estructura del bosque nuboso, y monitoreo la fauna con cámaras trampa.
@@ -40,7 +41,7 @@ Lo que se encuentra se registra en iNaturalist, y cualquiera puede consultarlo. 
 
 <div class="fotos tres">
 <figure><img src="/assets/img/notas/hormiguero.webp" alt="Ave de pecho anaranjado entre helechos y hojarasca" loading="lazy"><figcaption><i>Grallaria guatimalensis</i>, junio de 2024.</figcaption></figure>
-<figure><img src="/assets/img/notas/finca-utricularia.webp" alt="Flor blanca con bordes lila que sale de un tronco con musgo" loading="lazy"><figcaption><i>Utricularia jamesoniana</i>, septiembre de 2023. Registro de leo_alvalc.</figcaption></figure>
+<figure><img src="/assets/img/notas/finca-utricularia.webp" alt="Flor blanca con bordes lila que sale de un tronco con musgo" loading="lazy"><figcaption><i>Utricularia jamesoniana</i>, septiembre de 2023. Fotografía: Leonardo Álvarez Alcázar.</figcaption></figure>
 <figure><img src="/assets/img/notas/rana-vidrio.webp" alt="Rana verde pequeña en la punta de una hoja" loading="lazy"><figcaption>Rana de vidrio (<i>Espadarana prosoblepon</i>), diciembre de 2024.</figcaption></figure>
 </div>
 
