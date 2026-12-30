@@ -43,7 +43,7 @@ h1.t{font-size:clamp(2.7rem,6.4vw,4.8rem);line-height:.96;color:var(--pri)}
 .texto>*{max-width:44rem;margin-inline:auto}.texto>p{margin-top:1.2rem}.texto>p:first-child{margin-top:0;font-size:1.3rem;line-height:1.5}
 .texto h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin-top:3rem;margin-bottom:0}.texto ul{padding-left:1.2rem;margin-top:1.2rem}.texto li{margin:.4rem 0}
 .texto>.fotos{max-width:64rem;margin-top:2.2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem}
-.texto>.fotos.una{grid-template-columns:minmax(0,1fr);max-width:32rem}.texto>.fotos.peq{max-width:44rem}
+.texto>.fotos.una{grid-template-columns:minmax(0,1fr);max-width:32rem}.texto>.fotos.peq{max-width:44rem}.texto>.fotos.ancha{max-width:44rem}
 .fotos figure{margin:0}.fotos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.fotos.una img{aspect-ratio:auto;height:auto}.fotos.peq img{aspect-ratio:1}
 .fotos figcaption{margin-top:.6rem;font-size:1rem;line-height:1.4;color:#3f5a4d}
 .accion{margin-top:2.4rem!important}.accion a{display:inline-flex;align-items:center;min-height:3.4rem;padding:.6rem 1.5rem;border-radius:.4rem;background:var(--pri);color:#fff;font-weight:700;text-decoration:none;line-height:1.25}.accion a:hover{background:var(--hoja)}
