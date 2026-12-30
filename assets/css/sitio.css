@@ -100,3 +100,5 @@ h3{font-size:1.9rem}
 }
 @media(max-width:560px){.texto>.fotos:not(.peq){grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.disco.gira>svg{animation:none}}
+
+@media(min-width:821px){.fotos.tres{grid-template-columns:repeat(3,minmax(0,1fr))}}

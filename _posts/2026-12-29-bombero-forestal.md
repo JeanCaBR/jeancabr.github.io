@@ -6,7 +6,7 @@ alt: Jean Carlo con audífonos de vuelo dentro de un helicóptero
 foco: 50% 30%
 color: casco
 ---
-Soy bombero forestal porque mi trabajo lo pide. Soy profesional forestal del SINAC en la subregión Paquera-Lepanto y, además de mis labores ordinarias, me toca asumir la atención de los incendios forestales.
+Soy bombero forestal desde que llevé el primer curso, y desde entonces esta profesión me ha interesado muchísimo. Por eso me enorgullece que hoy sea parte de mi trabajo: soy profesional forestal del SINAC en la subregión Paquera-Lepanto y, además de mis labores ordinarias, me corresponde atender los incendios forestales.
 
 ## Dos veces en Canadá
 
