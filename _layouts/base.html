@@ -10,10 +10,12 @@
 <meta property="og:description" content="{{ desc | escape }}">
 <meta property="og:image" content="https://jeancabr.github.io{{ foto }}">
 <meta name="theme-color" content="{% if page.tema == "musica" %}#1b1c1f{% else %}#1f4d3a{% endif %}">
-<link rel="icon" href="/assets/img/cvicon.png">
+<link rel="icon" href="/assets/img/icono-jb.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/icono-jb-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icono-jb-180.png">
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/sitio.css?v=3">{% if page.tema %}
-<link rel="stylesheet" href="/assets/css/{{ page.tema }}.css?v=1">{% endif %}
+<link rel="stylesheet" href="/assets/css/{{ page.tema }}.css?v=2">{% endif %}
 </head>
 <body{% if page.tema %} class="{{ page.tema }}"{% endif %}>
 <header class="barra"><nav class="w menu" aria-label="Principal"><a href="/">Jean Barrantes</a>{% for m in site.data.menu %}<a href="{{ m.url }}"{% if page.url == m.url or page.seccion == m.url %} aria-current="page"{% endif %}>{{ m.nombre }}</a>{% endfor %}</nav></header>
