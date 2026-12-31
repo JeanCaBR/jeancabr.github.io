@@ -44,7 +44,7 @@ p{margin:0;max-width:60ch}ul,ol{margin:0;padding:0}
 
 /* encabezado con foto que se funde con el fondo */
 .heroe{position:relative;overflow:hidden}
-.heroe>img{position:absolute;right:0;top:0;width:54%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,#0000,#000 34%);mask-image:linear-gradient(90deg,#0000,#000 34%)}
+.heroe>img{position:absolute;right:0;top:0;width:54%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,#0000,#000 17%);mask-image:linear-gradient(90deg,#0000,#000 17%)}
 .heroe>.w{position:relative;min-height:min(76vh,42rem);display:flex;align-items:center;padding:4rem 0}
 .heroe>.w>div{width:min(100%,32rem)}
 .heroe p{margin-top:1.6rem;font-size:1.2rem;line-height:1.65;max-width:40ch}
