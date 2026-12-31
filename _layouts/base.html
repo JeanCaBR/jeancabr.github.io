@@ -4,24 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 {% assign desc = page.resumen | default: page.descripcion %}{% assign foto = page.foto | default: "/assets/img/jean-vancouver.webp" -%}
-<title>{% if page.url == "/" %}{{ page.title }}{% else %}{{ page.title }} | Jean Barrantes{% endif %}</title>
+<title>{% if page.url == "/" or page.titulo_solo %}{{ page.title }}{% else %}{{ page.title }} | Jean Barrantes{% endif %}</title>
 <meta name="description" content="{{ desc | escape }}">
 <meta property="og:title" content="{{ page.title | escape }}">
 <meta property="og:description" content="{{ desc | escape }}">
 <meta property="og:image" content="https://jeancabr.github.io{{ foto }}">
-<meta name="theme-color" content="{% if page.tema == "musica" %}#1b1c1f{% else %}#1f4d3a{% endif %}">
+<meta name="theme-color" content="{% if page.tema == "musica" %}#1b1c1f{% else %}#f3f5f1{% endif %}">
+<meta name="color-scheme" content="light dark">
+<script>/* tema elegido por la persona; si no ha elegido, sigue el de su dispositivo */
+try{var t=localStorage.getItem('sitio-tema');if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
 <link rel="icon" href="/assets/img/icono-jb.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/icono-jb-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/icono-jb-180.png">
-<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/sitio.css?v=6">{% if page.tema %}
-<link rel="stylesheet" href="/assets/css/{{ page.tema }}.css?v=3">{% endif %}
+<link rel="preload" href="/assets/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/raleway-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/sitio.css?v=7">{% if page.tema %}
+<link rel="stylesheet" href="/assets/css/{{ page.tema }}.css?v=4">{% endif %}
 </head>
 <body{% if page.tema %} class="{{ page.tema }}"{% endif %}>
-<header class="barra"><nav class="w menu" aria-label="Principal"><a href="/">Jean Barrantes</a>{% for m in site.data.menu %}<a href="{{ m.url }}"{% if page.url == m.url or page.seccion == m.url %} aria-current="page"{% endif %}>{{ m.nombre }}</a>{% endfor %}</nav></header>
-<main>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<header class="barra"><div class="w">
+<a class="marca" href="/"><i aria-hidden="true"></i>Jean Barrantes</a>
+<nav class="menu" aria-label="Principal">{% for m in site.data.menu %}<a href="{{ m.url }}"{% if page.url == m.url or page.seccion == m.url %} aria-current="page"{% endif %}>{{ m.nombre }}</a>{% endfor %}</nav>
+<button class="luz" type="button" id="luz" aria-label="Cambiar entre tema claro y oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lu" d="M20 14.2A8.3 8.3 0 0 1 9.8 4 8.3 8.3 0 1 0 20 14.2Z"/><g class="so"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></g></svg></button>
+<details class="cajon"><summary><span>Menú</span><svg viewBox="0 0 24 24" aria-hidden="true"><path class="r1" d="M3 8.5h18"/><path class="r2" d="M3 15.5h18"/></svg></summary>
+<nav aria-label="Principal, en teléfono">{% for m in site.data.menu %}<a href="{{ m.url }}"{% if page.url == m.url or page.seccion == m.url %} aria-current="page"{% endif %}><b>{{ m.nombre }}</b><span>{{ m.des }}</span></a>{% endfor %}</nav></details>
+</div></header>
+<main id="contenido">
 {{ content }}
 </main>
-<footer class="w pie"><div><h2>Contacto</h2><p><a href="mailto:jeancarlobr95@gmail.com">jeancarlobr95@gmail.com</a></p></div>
-<ul><li><a href="https://www.facebook.com/jeancarlo.barrantes/">Facebook</a></li><li><a href="https://www.linkedin.com/in/jean-carlo-barrantes-rodr%C3%ADguez-49480a196/">LinkedIn</a></li></ul></footer>
+<footer class="pie"><div class="w"><div><h2>Contacto</h2><p><a href="mailto:jeancarlobr95@gmail.com">jeancarlobr95@gmail.com</a></p></div>
+<ul>{% if page.url == "/cv.html" %}<li><a href="tel:+50689410735">+506 8941 0735</a></li>{% else %}<li><a href="https://www.facebook.com/jeancarlo.barrantes/">Facebook</a></li>{% endif %}<li><a href="https://www.linkedin.com/in/jean-carlo-barrantes-rodr%C3%ADguez-49480a196/">LinkedIn</a></li></ul></div></footer>
+<script src="/assets/js/sitio.js?v=1" defer></script>
 </body></html>

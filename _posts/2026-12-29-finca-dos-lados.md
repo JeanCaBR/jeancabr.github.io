@@ -5,7 +5,6 @@ foto: /assets/img/notas/finca-vibora.webp
 alt: Víbora verde y negra enrollada sobre la hojarasca, con la cabeza levantada
 foco: 66% 50%
 credito: "Foto de portada: Leonardo Álvarez Alcázar"
-color: bosque
 ---
 Finca Dos Lados está en Sarchí, Alajuela. Desde abril de 2021 investigo ahí la composición y la estructura del bosque nuboso, y monitoreo la fauna con cámaras trampa.
 

@@ -4,7 +4,6 @@ resumen: Rótulos, muebles, tablas y regalos personalizados, hechos en Jicaral d
 foto: /assets/img/notas/jb-tabla.webp
 alt: Tabla de picar con un oso, un venado, montañas y herramientas cruzadas, grabados con láser
 foco: 55% 68%
-color: madera
 ---
 Artesanías JB es mi emprendimiento. Hago rótulos, muebles, artesanías y otros productos personalizados, casi siempre en madera y con grabado láser. La tabla de la portada, por ejemplo, recuerda el viaje a Columbia Británica de 2026.
 

@@ -3,9 +3,11 @@ layout: base
 title: "Jean Barrantes: proyectos, notas y música"
 descripcion: Blog de Jean Carlo Barrantes. Proyectos, notas y experiencias, y la música que compongo.
 ---
-<section class="portada"><div class="hero"><h1>Bienvenidos a mi blog</h1><p>Soy Jean Carlo: ingeniero forestal, bombero forestal, estudiante de informática y músico aficionado. Aquí comparto mis proyectos, mis experiencias y la música que compongo.</p></div>
-<img class="retrato" src="/assets/img/jean-vancouver.webp" alt="Jean Carlo de pie junto al mar en Vancouver, con un puente y montañas al fondo" width="1333" height="1666">
-</section>
-<section class="w sec"><h2>Notas recientes</h2><ul class="notas">
+<section class="heroe ini"><img src="/assets/img/jean-vancouver.webp" alt="Jean Carlo de pie junto al mar en Vancouver, con un puente y montañas al fondo" width="1333" height="1667" style="object-position:30% 24%"><div class="w"><div><h1>Bienvenidos a mi blog</h1><p>Soy Jean Carlo: ingeniero forestal, bombero forestal, estudiante de informática y músico aficionado. Aquí comparto mis proyectos, mis experiencias y la música que compongo.</p></div></div></section>
+<section class="w sec"><h2>Notas recientes</h2><ul class="filas">
 {% for n in site.posts limit: 3 %}{% include nota.html n=n %}{% endfor %}
-</ul><div class="bts"><a class="bt b" href="/notas.html">Ver todas las notas</a></div></section>
+</ul><div class="bts"><a class="bt" href="/notas.html">Ver todas las notas</a></div></section>
+<section class="alt"><div class="w puertas">
+<a class="puerta" href="/tkabi/"><img src="/assets/img/tkabi-icono.png" alt="" width="64" height="64"><b>Tkabi App</b><span>Mi aplicación gratuita para la gestión de incendios forestales. Qué es, cómo se instala y cómo se usa.</span><u>Conocer Tkabi App</u></a>
+<a class="puerta son" href="/musica.html"><i aria-hidden="true"></i><b>Mi música</b><span>Las canciones que compongo, sus letras y la historia que hay detrás.</span><u>Escuchar mi música</u></a>
+</div></section>

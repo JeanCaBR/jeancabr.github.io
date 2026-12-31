@@ -1,4 +1,5 @@
-- {nombre: Proyectos, url: /proyectos.html}
-- {nombre: Notas, url: /notas.html}
-- {nombre: Mi música, url: /musica.html}
-- {nombre: Currículum, url: /cv.html}
+- {nombre: Proyectos, url: /proyectos.html, des: Lo que estoy construyendo}
+- {nombre: Tkabi App, url: /tkabi/, des: "Qué es, cómo se instala y cómo se usa"}
+- {nombre: Notas, url: /notas.html, des: "Experiencias, trabajo y naturaleza"}
+- {nombre: Mi música, url: /musica.html, des: "Canciones, letras y mi historia"}
+- {nombre: Currículum, url: /cv.html, des: Experiencia y formación}

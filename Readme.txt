@@ -13,4 +13,8 @@ COMO PUBLICAR UNA NOTA
 2. Nombre del archivo: fecha y titulo corto, por ejemplo 2027-01-15-mi-nota.md
 3. Copiar el encabezado de otra nota (lo que va entre las lineas ---) y cambiar titulo, resumen y foto.
 4. Escribir el texto debajo y tocar "Commit changes". En unos minutos aparece en Notas.
-Las fotos se suben a assets/img/notas. Colores posibles del encabezado: casco, bosque, madera.
+Las fotos se suben a assets/img/notas.
+5. Si la foto de portada es de otra persona, agregar en el encabezado: credito: "Foto de portada: Nombre"
+
+DONDE ESTA CADA COSA
+Menu: _data/menu.yml. Paginas de Tkabi App: carpeta tkabi. Colores del tema claro y oscuro: al inicio de assets/css/sitio.css.

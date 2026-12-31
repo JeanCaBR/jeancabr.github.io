@@ -1,15 +1,8 @@
 /* Página de Música. Colores del atardecer de Jean; letra espaciada como en sus portadas. */
-@font-face{font-family:Raleway;src:url(/assets/fonts/raleway-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:CaslonD;src:url(/assets/fonts/libre-caslon-display-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Caslon;src:url(/assets/fonts/libre-caslon-text-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Caslon;src:url(/assets/fonts/libre-caslon-text-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:Caslon;src:url(/assets/fonts/libre-caslon-text-latin-400-italic.woff2) format("woff2");font-style:italic;font-display:swap}
-.musica{--noche:#1b1c1f;--mar:#282a2d;--sol:#e2a266;--papel2:#dcd6ca;--claro:#ece8e0;--gris:#b3aea5;background:var(--noche);color:var(--claro);font:400 1.0625rem/1.75 Caslon,Georgia,serif}
+.musica{color-scheme:dark;--f:#1b1c1f;--f2:#282a2d;--t:#ece8e0;--g:#b3aea5;--l:#ece8e033;--ac:#e2a266;--ti:#e2a2661f;--noche:#1b1c1f;--mar:#282a2d;--sol:#e2a266;--papel2:#dcd6ca;--claro:#ece8e0;--gris:#b3aea5;background:var(--noche);color:var(--claro);font:400 1.0625rem/1.75 Caslon,Georgia,serif}
 .musica h1,.musica h2,.musica h3{color:inherit;font-weight:400;letter-spacing:0;font-family:CaslonD,Georgia,serif;line-height:1.08}
 .musica h2{font-size:clamp(2.3rem,5vw,3.7rem)}
-.musica .barra{background:var(--noche);color:var(--claro);font-family:Raleway,sans-serif}
-.musica .menu{font-size:1rem}.musica .menu a{font-weight:500}.musica .menu a:first-child{font-weight:600;letter-spacing:.02em}
-.musica .menu a:hover,.musica .menu a[aria-current]{border-color:var(--sol);border-bottom-width:1px}
+
 .musica .bt{border:1px solid #ece8e099;border-radius:0;background:none;color:var(--claro);font:600 1rem/1.25 Raleway,sans-serif;min-height:3.2rem;padding:.6rem 1.4rem}
 .musica .bt:hover{background:#ece8e01f}.musica .bt.a{background:var(--sol);border-color:var(--sol);color:#24180c}.musica .bt.a:hover{background:#efb780;border-color:#efb780}
 .enl a{font:600 1rem/1.4 Raleway,sans-serif;display:inline-block;padding:.45rem 0;margin-right:1.4rem;text-decoration-thickness:1px;text-decoration-color:var(--sol)}.enl a:hover{color:var(--sol)}
@@ -51,7 +44,7 @@
 .musica .anos p+p{grid-column:2;margin-top:1rem}
 .musica .anos .cd{display:grid;grid-column:2;grid-template-columns:9.5rem minmax(0,1fr);gap:1.4rem;align-items:center;margin-top:1.4rem;max-width:36rem;text-decoration:none}
 .cd img{display:block;width:100%;height:auto}.cd span{font-size:1rem;line-height:1.55;color:var(--gris)}.musica .anos .cd b{display:block;font:600 1.05rem/1.4 Raleway,sans-serif;color:var(--claro);text-decoration:underline;text-decoration-color:var(--sol);text-underline-offset:.25em;margin-bottom:.4rem}
-.musica .pie{color:var(--claro);border-top:1px solid #ece8e033;font-family:Raleway,sans-serif}.musica .pie h2{font-size:2.2rem}
+.musica .luz{display:none}
 @media(max-width:820px){
  .musica .anos p+p{grid-column:1}.musica .anos .cd{grid-column:1;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem}
  .ep .w,.sen .w,.hojas{grid-template-columns:minmax(0,1fr)}

@@ -1,0 +1,6 @@
+---
+layout: base
+---
+<header class="cima"><div class="w"><p class="tkm"><img src="/assets/img/tkabi-icono.png" alt="" width="64" height="64">Tkabi App</p><h1>{{ page.h1 | default: page.title }}</h1><p>{{ page.entrada }}</p>{% if page.url == "/tkabi/" %}<div class="bts"><a class="bt a" href="https://jeancabr.github.io/Tkabi-App/">Abrir Tkabi App</a><a class="bt" href="/tkabi/instalar/">Cómo instalarla</a></div>{% endif %}</div></header>
+<nav class="sub" aria-label="Documentación de Tkabi App"><div class="w">{% for m in site.data.tkabi %}<a href="{{ m.url }}"{% if page.url == m.url %} aria-current="page"{% endif %}>{{ m.nombre }}</a>{% endfor %}</div></nav>
+{{ content }}

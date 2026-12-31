@@ -7,4 +7,4 @@ future: true
 exclude: [Readme.txt, LICENSE]
 defaults:
   - scope: {path: "_posts"}
-    values: {layout: nota, permalink: "/notas/:title/"}
+    values: {layout: nota, permalink: "/notas/:title/", seccion: /notas.html}
