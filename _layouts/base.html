@@ -8,7 +8,9 @@
 <meta name="description" content="{{ desc | escape }}">
 <meta property="og:title" content="{{ page.title | escape }}">
 <meta property="og:description" content="{{ desc | escape }}">
-<meta property="og:image" content="https://jeancabr.github.io{{ foto }}">
+<meta property="og:image" content="https://jeanbarrantes.com{{ foto }}">
+<meta property="og:url" content="https://jeanbarrantes.com{{ page.url | remove: ".html" }}">
+<link rel="canonical" href="https://jeanbarrantes.com{{ page.url | remove: ".html" }}">
 <meta name="theme-color" content="{% if page.tema == "musica" %}#1b1c1f{% else %}#f3f5f1{% endif %}">
 <meta name="color-scheme" content="light dark">
 <script>/* tema elegido por la persona; si no ha elegido, sigue el de su dispositivo */
