@@ -1,0 +1,21 @@
+name: Prueba de construcción para el dominio
+on: {push: {branches: [prueba-dominio]}}
+permissions: {contents: read}
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ruby/setup-ruby@v1
+        with: {ruby-version: "3.4.4"}
+      - continue-on-error: true
+        run: |
+          bundle install 2>&1 | tail -5
+          bundle exec jekyll build 2>&1 | tail -12
+          echo "ARCHIVOS $(find _site -type f | wc -l) $(du -sh _site | cut -f1)"; ls -a _site
+          echo "== LOCK"; cat Gemfile.lock; echo "== FIN"
+          npx -y wrangler@4 deploy --dry-run 2>&1 | tail -15
+          npx -y wrangler@4 dev --port 8799 > /tmp/d.log 2>&1 &
+          sleep 15
+          for u in / /cv.html /cv /musica.html /notas.html /notas/bombero-forestal/ /tkabi/ /tkabi/guia/ /assets/css/sitio.css /Gemfile /wrangler.jsonc /noexiste; do echo "$u $(curl -s -o /tmp/a -w '%{http_code} %{redirect_url}' http://127.0.0.1:8799$u)"; done
+          for u in / /notas/bombero-forestal/ /tkabi/guia/ /cv /musica /proyectos /notas /tkabi/politicas/; do curl -sL http://127.0.0.1:8799$u > /tmp/a; v=$u; case $u in /cv|/musica|/proyectos|/notas) v=$u.html;; esac; curl -sL https://jeancabr.github.io$v > /tmp/b; cmp -s /tmp/a /tmp/b && echo "IGUAL $u" || { echo "DISTINTO $u"; diff /tmp/a /tmp/b | head -6; }; done

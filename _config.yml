@@ -4,7 +4,7 @@ include: [".well-known"]
 # Notas: cada archivo de _posts/ es una nota. Se publica en /notas/nombre/
 timezone: America/Costa_Rica
 future: true
-exclude: [Readme.txt, LICENSE]
+exclude: [Readme.txt, LICENSE, Gemfile, Gemfile.lock, wrangler.jsonc, vendor, node_modules]
 defaults:
   - scope: {path: "_posts"}
     values: {layout: nota, permalink: "/notas/:title/", seccion: /notas.html}
