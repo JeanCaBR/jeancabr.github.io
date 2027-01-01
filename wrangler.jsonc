@@ -1,0 +1,8 @@
+{
+	// Publica la página en jeanbarrantes.com (Cloudflare). GitHub Pages no usa este archivo.
+	"name": "jeanbarrantes",
+	"compatibility_date": "2026-12-31",
+	"assets": {
+		"directory": "./_site"
+	}
+}
