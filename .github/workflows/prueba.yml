@@ -6,12 +6,19 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
+        with: {fetch-depth: 0}
       - uses: ruby/setup-ruby@v1
         continue-on-error: true
         with: {ruby-version: "3.4.4"}
       - continue-on-error: true
         run: |
-          bundle install 2>&1 | tail -5
+          export LANG=C LC_ALL=C
+          ruby -e 'puts "TEXTO #{Encoding.default_external}"'
+          export BUNDLE_WITHOUT="development test"
+          cp Gemfile /tmp/G; git show origin/main:Gemfile > Gemfile 2>/dev/null || sed -i '/^Encoding/d' Gemfile
+          bundle install 2>&1 | tail -2
+          echo "== ANTES"; bundle exec jekyll build 2>&1 | grep -m2 "US-ASCII\|done in" || true
+          cp /tmp/G Gemfile; echo "== DESPUES"; bundle install 2>&1 | tail -1
           bundle exec jekyll build 2>&1 | tail -12
           echo "ARCHIVOS $(find _site -type f | wc -l) $(du -sh _site | cut -f1)"; ls -a _site
           echo "== LOCK"; cat Gemfile.lock; echo "== FIN"
