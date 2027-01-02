@@ -40,4 +40,4 @@ Gracias a Dios, trabajé con excelentes profesionales y excelentes personas, y a
 
 ## De la experiencia a una herramienta
 
-Hoy desarrollo [Tkabi App](https://jeancabr.github.io/Tkabi-App/), una aplicación gratuita para administrar mejor la información de los incendios, en el campo y en la oficina.
+Hoy desarrollo [Tkabi App](https://tkabi-app.com/), una aplicación gratuita para administrar mejor la información de los incendios, en el campo y en la oficina.
