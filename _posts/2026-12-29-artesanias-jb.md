@@ -25,4 +25,4 @@ Madera, vidrio, porcelana, cuero y algunos plásticos. Usted trae la idea, el no
 
 Cada pieza es personalizada y se cotiza según lo que usted necesite. No hago ventas al por mayor. Escríbame por WhatsApp y cuénteme su idea. El taller está en Jicaral, Lepanto.
 
-<div class="bts"><a class="bt a" href="https://wa.me/50689410735?text=Hola%2C%20quiero%20cotizar%20un%20grabado">Cotizar por WhatsApp</a><a class="bt b" href="https://www.facebook.com/profile.php?id=61592444412072">Ver Artesanías JB en Facebook</a></div>
+<div class="bts"><a class="bt a" href="https://wa.me/50662952102?text=Hola%2C%20quiero%20cotizar%20un%20grabado">Cotizar por WhatsApp</a><a class="bt b" href="https://www.facebook.com/profile.php?id=61592444412072">Ver Artesanías JB en Facebook</a></div>
